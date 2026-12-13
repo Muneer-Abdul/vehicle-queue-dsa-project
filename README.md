@@ -1,53 +1,74 @@
 # LTA Vehicle Inspection Queue System
 
-## About the Project
+## Project Overview
 
-This project is a console-based Java application designed around the concept of a Vehicle Inspection Queue System.
+The LTA Vehicle Inspection Queue System is a console-based Java application designed to manage vehicles waiting for inspection.
 
-It demonstrates how users can interact with a vehicle inspection queue through a simple menu-driven interface.
+The project demonstrates the implementation of the **Queue Data Structure**, following the First-In, First-Out (FIFO) principle. Vehicles are added to the queue and processed in the order they arrive.
 
 ## Features
 
-- Enqueue Vehicle
-- Dequeue Vehicle
-- View Front Vehicle
-- Print Vehicle Queue
-- Exit Application
+- **Enqueue Vehicle:** Add a vehicle to the inspection queue.
+- **Dequeue Vehicle:** Remove the vehicle at the front of the queue.
+- **Front of Queue:** Display the vehicle currently waiting at the front.
+- **Print Vehicle Queue:** Display all vehicles currently in the queue.
+- **Exit:** Terminate the application.
 
 ## Technologies Used
 
 - Java
-- Java Scanner Class
-- Queue Data Structure Concepts
-- Menu-driven Programming
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms (DSA)
+- Queue Data Structure
+- FIFO (First-In, First-Out)
 
-## Program Structure
+## Queue Implementation
 
-Currently, this repository contains:
+The system uses a queue with a maximum capacity of 10 vehicles.
 
-- `Main.java` – Main application file containing the menu, user input handling, and queue operation calls.
+The FIFO principle ensures that the first vehicle added to the queue is the first vehicle removed for inspection.
 
 ## How to Run
 
-Compile the Java file using:
+1. Clone this repository:
 
-```bash
-javac Main.java
-```
+   ```bash
+   git clone https://github.com/abdulmuneer/vehicle-inspection-queue-system.git
+   ```
 
-Run the application:
+2. Navigate to the project directory.
 
-```bash
-java Main
-```
+3. Compile the Java files:
 
-**Note:** The current Main.java references the `Vehicle` and `VehicleQueue` classes, which must be available separately for successful compilation and execution.
+   ```bash
+   javac Main.java Vehicle.java VehicleQueue.java
+   ```
+
+4. Run the application:
+
+   ```bash
+   java Main
+   ```
+
+## Learning Objectives
+
+This project demonstrates practical knowledge of:
+
+- Implementing queue operations in Java.
+- Understanding FIFO principles.
+- Applying Object-Oriented Programming concepts.
+- Managing user input through the Java Scanner class.
+- Developing menu-driven console applications.
 
 ## Author
 
 **Abdul Muneer**
 
-Bachelor of Information Technology  
+Bachelor of Information Technology Student  
 University of Fiji
 
-GitHub: https://github.com/abdulmuneer
+GitHub: [abdulmuneer](https://github.com/abdulmuneer)
+
+---
+
+*Developed as a practical programming project to demonstrate Java programming and Data Structures and Algorithms.*
